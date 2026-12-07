@@ -15,8 +15,8 @@ CLASS_NAMES = ["GPU", "Hard Disk", "Motherboard", "Processor", "RAM"]
 # -----------------------------
 # Load model
 # -----------------------------
-print("Loading model...")
-model = load_model(MODEL_PATH)
+print("Loading model...v2_hardware_model.keras")
+model = load_model(v2_hardware_model.keras)
 print("Model loaded successfully!")
 
 # -----------------------------
